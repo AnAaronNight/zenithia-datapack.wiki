@@ -1,6 +1,6 @@
 # Zenithia Datapack Wiki
 
-## [Crafting]()
+## [Recipes](https://github.com/AnAaronNight/zenithia-datapack/wiki/Recipes/)
 New or modified recipes for the crafting table, furnace, stonecutter, and smithing table.
 
 ## [Commands]()
